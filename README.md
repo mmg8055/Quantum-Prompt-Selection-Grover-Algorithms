@@ -1,2 +1,3 @@
 # Quantum-Prompt-Selection-Grover-Algorithms
 Quantum Prompt Selection for Large Language Models Using BLEU-Guided Grover’s Algorithm
+This approach enables efficient quantum-assisted selection of high-quality prompts from a large candidate set. We simulate the framework using Qiskit and validate its performance on synthetic outputs modeled on quantum computing terminology. The results demonstrate improved selection fidelity and semantic alignment under quantum-enhanced filtering. This work highlights a new direction in Quantum AI, where natural language understanding meets quantum search, offering promising implications for prompt engineering and quantum-classical AI systems.
